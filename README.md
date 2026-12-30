@@ -4,3 +4,6 @@
 
  - Added villages configration setup ....
  
+### V0.0.2
+
+ - edit villages update and create is added 
